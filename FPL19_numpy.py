@@ -14,4 +14,3 @@ print("Elements at indices 1, 3, 5:", arr[1::2])
 result = arr + 5
 print("Array after adding 5:", result)
 
-print("Mean:", f"{np.mean(arr):.2f}")
