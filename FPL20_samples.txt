@@ -1,0 +1,75 @@
+Test Case 1- Eligible students
+Input:
+5
+Aman 85 90
+Riya 70 80
+Rahul 55 90
+Priya 90 85
+Karan 60 75
+
+Expected output:
+Name    Marks      Attendence
+Priya     90         85.0
+Aman      85         90.0
+Riya      70         80.0
+Karan     60         75.0
+Total Eligible Students: 4
+
+Test Case 2 -No eligible students
+Input:
+3
+Aman 50 90
+Riya 80 70
+Rahul 55 60
+
+Expected output:
+No Eligible Students
+
+Test Case 3 - Equal marks(alphabetical sorting)
+Input:
+4
+Zoya 80 90
+Aman 80 85
+Riya 75 80
+Dev 80 95
+
+Expected output:
+Name   Marks   Attendence
+Aman    80       85.0
+Dev     80       95.0
+Zoya    80       90.0
+Riya    75       80.0
+Total Eligible Students: 4
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
